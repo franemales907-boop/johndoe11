@@ -433,3 +433,13 @@ ul li:not(.zbroj){
 button:hover{
     cursor: pointer;
 }
+.title-text::after{
+    content: ' ';
+    position: absolute;
+    background-color: #FEB633;
+    width: 100px;
+    height: 4px;
+    left: 50%;
+    transform:translateX(-50%);
+    display: block;
+}
